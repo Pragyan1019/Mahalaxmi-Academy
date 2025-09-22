@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: font1;
+  src: url(/Fonts/font1.ttf);
+}
+@font-face {
+  font-family: font1;
+  src: url(/Fonts/font2.woff2);
+}
+@font-face {
+  font-family: font3;
+  src: url(/Fonts/font4.woff2);
+}
+
+*{ 
+  box-sizing: border-box; 
+}
+body{
+  background-color: #255799;
+}
