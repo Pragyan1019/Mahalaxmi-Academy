@@ -29,12 +29,9 @@ const Contact = () => {
 <span className='text-xl font-light font-[font1]'>01-5580096</span>
 </div></div>
 <div className=' flex items-center justify-center w-[90%] mt-3 pt-3 text-center'>
-  <span>&copy; Copyright 2025. All Rights Reserved. Developed by 
-  <span className=" font-[font3] text-lg font-semibold"> Pragyan Ghimire</span>.</span>
+  <span>&copy; Copyright 2025. All Rights Reserved. 
+  .</span>
 </div>
-<a href="https://www.linkedin.com/in/pragyan-ghimire-508717363/">
-<span className='flex font-[font1] font-bold gap-1 underline'>
-    <img src="/Images/linkedin.png" alt="logo" className='w-5 font-[font3]'/><p>LinkedIn</p></span></a>
 </div>
     </div>
     </section>
